@@ -41,7 +41,7 @@ Na tela de Splash adicionamos a logo da empresa e logo abaixo um LinearProgressI
 
 # Tela Principal
 
-imagem da tela principal
+![image](https://github.com/user-attachments/assets/0198160b-0940-4c67-aa05-e32d725f14b4)
 
 
 Logo ao abrir a tela inicial você consegue ver a logo da empresa, uma barra de pesquisa, os filtros por classificação indicativa e os cards dos produtos.
@@ -150,7 +150,7 @@ Imagem e textos
 
 # Tela Detalhe Produto
 
-imagem da tela 
+![image](https://github.com/user-attachments/assets/8af1a2fc-bcd4-4486-9528-5db070e5e3ad)
 
 
 Na tela Detalhe Produto é apresentado um carrossel com tres imagens do produto que foram inseridas na lista. Ao arrastar para o lado você tem acesso a todas, e ao clicar em cima de alguma imagem é possivel ver a imagem em tela cheia. 
@@ -232,8 +232,9 @@ Logo abaixo da imagem há o preçoantigo e o novo maior, o preço parcelado e o 
 
 #Tela de Pesquisa
 
-imagem da tela 
-
+![image](https://github.com/user-attachments/assets/feeb5df3-01f4-4116-9e55-45e3837941d5)
+![image](https://github.com/user-attachments/assets/a08cbf14-7495-43ba-b972-5e756fc83d80)
+![image](https://github.com/user-attachments/assets/14524347-ae34-49f4-a0a9-b23d5181cf20)
 
 Ao clicar na barra de pesquisa da tela principal o usuário é encaminhado para uma tela de pesquisa, que assim que ele entra e nao digita nada na barra é mostrada a tela em branco com cataventos. Assim que ele começar a digitar a pesquisa já funciona apresentando os produtos ali presentes, se nao houver nenhum produto com o nome que o usuário digitou será mostrado uma mensagem de erro.
 
