@@ -151,7 +151,8 @@ Imagem e textos
 # Tela Detalhe Produto e Imagem em tela cheia 
 
 ![image](https://github.com/user-attachments/assets/8af1a2fc-bcd4-4486-9528-5db070e5e3ad)
-![image](https://github.com/user-attachments/assets/066139b9-2665-44b4-889a-58747f745ffa)
+![image](https://github.com/user-attachments/assets/afb02f24-55f0-4b33-866d-710527dc0526)
+
 
 
 
