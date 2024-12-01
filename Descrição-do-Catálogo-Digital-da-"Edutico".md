@@ -1,4 +1,4 @@
-**Integrantes: Evelyn Karina, Flavia Amaral, Marcos Freire, Maria Clara e Rebeka Amorim **
+### **Integrantes: Evelyn Karina, Flavia Amaral, Marcos Freire, Maria Clara e Rebeka Amorim**
 
 
 # Tela de Splash
