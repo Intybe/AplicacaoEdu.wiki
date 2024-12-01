@@ -148,7 +148,7 @@ Imagem e textos
             ),
           ),`
 
-# Tela Detalhe Produto
+# Tela Detalhe Produto e Imagem em tela cheia 
 
 ![image](https://github.com/user-attachments/assets/8af1a2fc-bcd4-4486-9528-5db070e5e3ad)
 
