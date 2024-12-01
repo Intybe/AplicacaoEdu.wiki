@@ -4,7 +4,7 @@
 
 Na tela de Splash adicionamos a logo da empresa e logo abaixo um LinearProgressIndicator que a partir do Timer adicionado depois de um determinado tempo é encaminhado para a tela principal.
 
-```class _SplashScreenState extends State<SplashScreen> {
+`class _SplashScreenState extends State<SplashScreen> {
   @override
   void initState() {
     super.initState();
