@@ -37,7 +37,7 @@ Na tela de Splash adicionamos a logo da empresa e logo abaixo um LinearProgressI
     ),
   ),
   );
-  }```
+  }`
 
 # Tela Principal
 
@@ -151,8 +151,6 @@ Imagem e textos
 # Tela Detalhe Produto e Imagem em tela cheia 
 
 ![image](https://github.com/user-attachments/assets/8af1a2fc-bcd4-4486-9528-5db070e5e3ad)
-![image](https://github.com/user-attachments/assets/e5481dc5-3291-488e-9d97-3e4e68ea1313)
-
 
 
 Na tela Detalhe Produto é apresentado um carrossel com tres imagens do produto que foram inseridas na lista. Ao arrastar para o lado você tem acesso a todas, e ao clicar em cima de alguma imagem é possivel ver a imagem em tela cheia. 
