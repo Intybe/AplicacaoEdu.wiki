@@ -23,9 +23,11 @@ class _SplashScreenState extends State<SplashScreen> {
 ![image](https://github.com/user-attachments/assets/0198160b-0940-4c67-aa05-e32d725f14b4)
 
 
-Logo ao abrir a tela inicial você consegue ver a logo da empresa, uma barra de pesquisa, os filtros por classificação indicativa e os cards dos produtos.
-Todas as funcionalidades do app são utilizadas o sistema de Listas.
-Para realizar os filtros de classificação indicativa foi necessário criar uma classe Produto para armazenar os dados dos produtos. A partir disso fizemos uma função para pegar somente o item "faixaEtaria" da lista produtos, onde se nenhuma faixa etária foi selecionada, exibe todos os produtos e se caso for selecionada inclui produtos com faixa etária maior ou igual à selecionada.
+ Logo ao abrir a tela inicial você consegue ver a logo da empresa, uma barra de pesquisa, os filtros por classificação indicativa e os cards dos produtos.
+
+ Todas as funcionalidades do app são utilizadas o sistema de Listas.
+
+ Para realizar os filtros de classificação indicativa foi necessário criar uma classe Produto para armazenar os dados dos produtos. A partir disso fizemos uma função para pegar somente o item "faixaEtaria" da lista produtos, onde se nenhuma faixa etária foi selecionada, exibe todos os produtos e se caso for selecionada inclui produtos com faixa etária maior ou igual à selecionada.
 
 ```
 class Produto {
@@ -73,7 +75,7 @@ class Produto {
 
 ```
 
-Os cards dos produtos eles são compostos por uma imagem do produto, um texto do nome do produto e outro texto com o preço (sempre puxando os itens da lista). E ao clicar no card o usuário é encaminhado para a tela Detalhe Produto.
+ Os cards dos produtos eles são compostos por uma imagem do produto, um texto do nome do produto e outro texto com o preço (sempre puxando os itens da lista). E ao clicar no card o usuário é encaminhado para a tela Detalhe Produto.
 
 ```
 @override
@@ -87,7 +89,7 @@ Os cards dos produtos eles são compostos por uma imagem do produto, um texto do
       ),
 ```
 
-Imagem e textos
+ Imagem e textos
 
 ```
 child: Padding(
@@ -136,8 +138,9 @@ child: Padding(
 ![image](https://github.com/user-attachments/assets/afb02f24-55f0-4b33-866d-710527dc0526)
 
 
-Na tela Detalhe Produto é apresentado um carrossel com tres imagens do produto que foram inseridas na lista. Ao arrastar para o lado você tem acesso a todas, e ao clicar em cima de alguma imagem é possivel ver a imagem em tela cheia. 
-Para obter este carrossel criamos uma classe especifica para isso, onde ela pega as imagens que foram adicionadas na lista e apresenta na tela. Para mudar a imagem do carrossel utilizamos o método dispose() que serve para liberar o controlador quando o widget for descartado. (obs: utilizamos a imagem em tela cheia como se fosse uma outra tela, entao ao clicar nela pequena o usuário é encaminhado para a tela imagem em tela cheia, e a partir de um botao ele pode retornar a tela detalhes de produto).
+ Na tela Detalhe Produto é apresentado um carrossel com tres imagens do produto que foram inseridas na lista. Ao arrastar para o lado você tem acesso a todas, e ao clicar em cima de alguma imagem é possivel ver a imagem em tela cheia. 
+
+ Para obter este carrossel criamos uma classe especifica para isso, onde ela pega as imagens que foram adicionadas na lista e apresenta na tela. Para mudar a imagem do carrossel utilizamos o método dispose() que serve para liberar o controlador quando o widget for descartado. (obs: utilizamos a imagem em tela cheia como se fosse uma outra tela, entao ao clicar nela pequena o usuário é encaminhado para a tela imagem em tela cheia, e a partir de um botao ele pode retornar a tela detalhes de produto).
 
 ```
 class _CarrosselProdutoState extends State<CarrosselProduto> {
@@ -187,7 +190,7 @@ child: PageView.builder(
                     },
 ```
 
-E aqui está a classe que exibe a imagem
+ E aqui está a classe que exibe a imagem
 
 ```
 class ImgCheia extends StatelessWidget {
@@ -215,18 +218,18 @@ class ImgCheia extends StatelessWidget {
 }
 ```
 
-Logo abaixo da imagem há o preçoantigo e o novo maior, o preço parcelado e o estoque(Se está disponivel ou indisponivel). E abaixo do container dessas informações temos outro container com a descrição do produto.
+ Logo abaixo da imagem há o preçoantigo e o novo maior, o preço parcelado e o estoque(Se está disponivel ou indisponivel). E abaixo do container dessas informações temos outro container com a descrição do produto.
 
 
-#Tela de Pesquisa
+# Tela de Pesquisa
 
 ![image](https://github.com/user-attachments/assets/feeb5df3-01f4-4116-9e55-45e3837941d5)
 ![image](https://github.com/user-attachments/assets/a08cbf14-7495-43ba-b972-5e756fc83d80)
 ![image](https://github.com/user-attachments/assets/14524347-ae34-49f4-a0a9-b23d5181cf20)
 
-Ao clicar na barra de pesquisa da tela principal o usuário é encaminhado para uma tela de pesquisa, que assim que ele entra e nao digita nada na barra é mostrada a tela em branco com cataventos. Assim que ele começar a digitar a pesquisa já funciona apresentando os produtos ali presentes, se nao houver nenhum produto com o nome que o usuário digitou será mostrado uma mensagem de erro.
+ Ao clicar na barra de pesquisa da tela principal o usuário é encaminhado para uma tela de pesquisa, que assim que ele entra e nao digita nada na barra é mostrada a tela em branco com cataventos. Assim que ele começar a digitar a pesquisa já funciona apresentando os produtos ali presentes, se nao houver nenhum produto com o nome que o usuário digitou será mostrado uma mensagem de erro.
 
-Na classe pesquisa, primeiro será nececessário utilizar uma lista filtrada, para o que o usuário irá digitar. Após terá o controlador do campo de pesquisa, e então terá a função que irá verificar se o campo não está vazio e vai filtrar os produtos. Verificando se o texto que foi digitado corresponde com o nome de algum produto, ignorando letras minusculas e maiusculas e criando uma nova listra que corresponda aos produtos filtrados. Após todos os produtos serão exibidos. E se caso a caixa de texto estiver vazia, nada será mostrado.
+ Na classe pesquisa, primeiro será nececessário utilizar uma lista filtrada, para o que o usuário irá digitar. Após terá o controlador do campo de pesquisa, e então terá a função que irá verificar se o campo não está vazio e vai filtrar os produtos. Verificando se o texto que foi digitado corresponde com o nome de algum produto, ignorando letras minusculas e maiusculas e criando uma nova listra que corresponda aos produtos filtrados. Após todos os produtos serão exibidos. E se caso a caixa de texto estiver vazia, nada será mostrado.
 
 
 ```
