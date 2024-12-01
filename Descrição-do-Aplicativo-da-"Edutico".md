@@ -1,3 +1,3 @@
 # Tela de Splash
 
-![image](https://github.com/user-attachments/assets/f5ca709d-3506-412b-9ad8-447748e5896d)
+![image](https://github.com/user-attachments/assets/069e3efa-f4ac-4f39-b4e8-6f9a947f6257)
