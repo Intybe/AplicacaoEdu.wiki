@@ -16,29 +16,6 @@ class _SplashScreenState extends State<SplashScreen> {
       ));
     });
   }
-
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      backgroundColor: const Color(0xFFFFFEF8), 
-      body: Center(
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: <Widget>[
-            Image.asset('assets/logoEdu.png'), 
-            const SizedBox(height: 20), 
-            SizedBox(
-              width: 90,
-              child: LinearProgressIndicator(
-                valueColor: const AlwaysStoppedAnimation<Color>(Colors.blue), 
-                backgroundColor: Colors.grey[300], // Cor de fundo da barra
-              ),
-            ),
-          ],
-    ),
-  ),
-  );
-  }
 ```
 
 # Tela Principal
